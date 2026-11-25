@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ПроФит</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/image/logo/favicon.svg" type="image/x-icon">
+</head>
+
+<body>
+    <!-- хэдер -->
+    <header>
+        <div class="header container">
+            <img src="assets/image/logo/logo.svg" alt="лого">
+            <nav>
+                <a href="#">Главная</a>
+                <a href="#service">Услуги</a>
+                <a href="#trainings">Тренировки</a>
+                <a href="#aboutus">О нас</a>
+                <a href="#recepts">Рецепты</a>
+            </nav>
+            <a id="tel" href="tel:+79991628850">+7(999)162-88-50</a>
+            <a class="head-btn">Войти</a>
+        </div>
+    </header>
+    <!-- хэдер конец -->
+
+    <!-- баннер -->
+    <div class="banner-bgc">
+        <div class="banner-bgct">
+            <div class="banner container">
+                <div class="banner-text">
+                    <h1>Мы создаем здоровых <br>и сильных людей, <br> <span><b>вы</b> - их лучшая <br> версия!</span>
+                    </h1>
+                    <a href="#trainings" class="banner-btn">Начать тренироваться →</a>
+                </div>
+                <img src="assets/image/bg/HIT.png" alt="мужикнабаннере">
+            </div>
+        </div>
+    </div>
+    <hr class="bannerhr">
+    <!-- баннер конец-->
+
+    <!-- услуги -->
+    <div class="service container" id="service">
+        <div class="title">
+            <p>Доступно на любых девайсах</p>
+            <h2>Тренировки онлайн - единая подписка на все!</h2>
+        </div>
+        <div class="service-cards">
+            <div class="service-card">
+                <img src="assets/image/service/card1.webp" alt="эффтренировки">
+                <div class="service-text">
+                    <span>01</span>
+                    <h2>Эффективные
+                        тренировки</h2>
+                    <a href="#">Узнать больше →</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/service/card2.webp" alt="звезтренеры">
+                <div class="service-text">
+                    <span>02</span>
+                    <h2>Звездные тренеры</h2>
+                    <a href="#">Узнать больше →</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/service/card3.webp" alt="правпитание">
+                <div class="service-text">
+                    <span>03</span>
+                    <h2>Правильное питание</h2>
+                    <a href="#">Узнать больше →</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/service/card4.webp" alt="обучкурсы">
+                <div class="service-text">
+                    <span>04</span>
+                    <h2>Обучающие курсы</h2>
+                    <a href="#">Узнать больше →</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/service/card5.webp" alt="полезстатьи">
+                <div class="service-text">
+                    <span>05</span>
+                    <h2>Полезные <br> статьи</h2>
+                    <a href="#">Узнать больше →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- услуги конец -->
+
+    <!-- тренировки -->
+    <div class="trainings" id="trainings">
+        <div class="trainings-block container">
+            <div class="title">
+                <p>Похудеть, набрать массу или всегда оставаться в форме — выбирай то, что подходит именно тебе!
+                </p>
+                <h2>Эффективные программы тренировок</h2>
+            </div>
+            <input type="radio" name="r" id="t1" checked>
+            <input type="radio" name="r" id="t2">
+            <input type="radio" name="r" id="t3">
+            <input type="radio" name="r" id="t4">
+            <input type="radio" name="r" id="t5">
+            <div class="filter">
+                <label for="t1">Все</label>
+                <label for="t2">Новинки</label>
+                <label for="t3">Популярные</label>
+                <label for="t4">Силовые</label>
+                <label for="t5">Для новичков</label>
+            </div>
+            <div class="trainings-cards">
+                <div class="trainings-card r3" hidden>
+                    <img src="assets/image/trainings/card1.png" alt="йога">
+                    <div class="trainings-text">
+                        <span class="type">Популярное</span>
+                        <h2>Вечерняя йога</h2>
+                        <h3>Дарья Груздева</h3>
+                        <p>10 тренировок <span>•</span> 17 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r2" hidden>
+                    <img src="assets/image/trainings/card2.png" alt="кардио">
+                    <div class="trainings-text">
+                        <span class="type">Новинка</span>
+                        <h2>Кардио</h2>
+                        <h3>Михаил Прыгунов</h3>
+                        <p>6 тренировок <span>•</span> 21 минута</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r3" hidden>
+                    <img src="assets/image/trainings/card3.png" alt="антицеллюлит">
+                    <div class="trainings-text">
+                        <span class="type">Популярное</span>
+                        <h2>Антицеллюлит</h2>
+                        <h3>Александра Шеклеина</h3>
+                        <p>12 тренировок <span>•</span> 21 минута</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r4" hidden>
+                    <img src="assets/image/trainings/card4.png" alt="хиит">
+                    <div class="trainings-text">
+                        <span class="type">Силовые</span>
+                        <h2>HIIT</h2>
+                        <h3>Михаил Прыгунов</h3>
+                        <p>20 тренировок <span>•</span> 13 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r2" hidden>
+                    <img src="assets/image/trainings/card5.png" alt="сила">
+                    <div class="trainings-text">
+                        <span class="type">Новинка</span>
+                        <h2>Сила и гибкость</h2>
+                        <h3>Виктория Вакулина</h3>
+                        <p>10 тренировок <span>•</span> 14 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r4" hidden>
+                    <img src="assets/image/trainings/card6.png" alt="зарядки">
+                    <div class="trainings-text">
+                        <span class="type">Силовые</span>
+                        <h2>Зарядки 3.0</h2>
+                        <h3>Ольга Дерендеева</h3>
+                        <p>30 тренировок <span>•</span> 11 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r5" hidden>
+                    <img src="assets/image/trainings/card7.png" alt="хатха">
+                    <div class="trainings-text">
+                        <span class="type">Подходит новичкам</span>
+                        <h2>Хатха йога</h2>
+                        <h3>Дмитрий Ковальчук</h3>
+                        <p>15 тренировок <span>•</span> 30 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+                <div class="trainings-card r5" hidden>
+                    <img src="assets/image/trainings/card8.png" alt="тонус">
+                    <div class="trainings-text">
+                        <span class="type">Подходит новичкам</span>
+                        <h2>Всё в тонусе</h2>
+                        <h3>Иванна Идуш</h3>
+                        <p>12 тренировок <span>•</span> 12 минут</p>
+                        <a href="#">Начать тренироваться →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- тренировки конец-->
+
+    <!-- эксперты -->
+    <div class="expert" id="aboutus">
+        <div class="expert-block container">
+            <div class="title">
+                <p>Всегда рядом чтобы помочь</p>
+                <h2>Наши эксперты</h2>
+            </div>
+            <div class="expert-cards">
+                <div class="expert-card">
+                    <img src="assets/image/experts/card1.webp" alt="тетя1">
+                    <h2>Анастасия Завистовская</h2>
+                    <p>Наставница ПроФит</p>
+                </div>
+                <div class="expert-card">
+                    <img src="assets/image/experts/card2.webp" alt="дядя1">
+                    <h2>Михаил <br>Прыгунов</h2>
+                    <p>ЭКсперт ПроФит</p>
+                </div>
+                <div class="expert-card">
+                    <img src="assets/image/experts/card3.webp" alt="тетя2">
+                    <h2>Иванна <br>Идуш</h2>
+                    <p>Инструкторша ПроФит</p>
+                </div>
+                <div class="expert-card">
+                    <img src="assets/image/experts/card4.webp" alt="дядя2">
+                    <h2>Дмитрий <br>Ковальчук</h2>
+                    <p>Тренер ПроФит</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- эксперты конец-->
+
+    <!-- подписка -->
+    <div class="subscription">
+        <div class="subscription-block container">
+            <div class="subscription-text">
+                <div class="title" id="subscrtitle">
+                    <p>Оформи подписку</p>
+                    <h2>Занимайся в любое <br> время, в любом месте</h2>
+                    <h3>Доступно на любых устройствах</h3>
+                    <span>Оформи подписку и получи мгновенный доступ <br> ко всем программам и тренировкам</span>
+                    <a href="#">Начать тренироваться →</a>
+                </div>
+            </div>
+            <div class="line"></div>
+            <div class="line2"></div>
+            <div class="tch1"></div>
+            <div class="tch2"></div>
+            <div class="tch3"></div>
+            <div class="tch4"></div>
+            <div class="phone">
+                <div class="camera"></div>
+                <div class="inside">
+                    <img class="logo_phone" src="assets/image/logo/logo.svg" alt="лого">
+                    <h3>Тренировки онлайн</h3>
+                    <div class="trains">
+                        <div class="train">
+                            <img src="assets/image/trainings/card4.png" alt="хиит">
+                            <h4>HIIT<br><span>13 минут</span></h4>
+                            <p>▶</p>
+                        </div>
+                        <div class="train">
+                            <img src="assets/image/trainings/card6.png" alt="зарядки">
+                            <h4>Зарядки 3.0<br> <span>11 минут</span></h4>
+                            <p>▶</p>
+                        </div>
+                        <div class="train">
+                            <img src="assets/image/trainings/card7.png" alt="хатха">
+                            <h4>Хатха йога<br> <span>30 минут</span></h4>
+                            <p>▶</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="phone_btn">Начать тренироваться</p>
+            </div>
+        </div>
+    </div>
+    <!-- подписка конец-->
+
+    <!-- рецепты -->
+    <div class="recepts container" id="recepts">
+        <div class="title">
+            <p>Рецепты</p>
+            <h2>В подписке: <br>новые рецепты каждый месяц</h2>
+            <h3>Специальные рецепты для завтрака, обеда и ужина, которые удовлетворяют потребности организма и должны войти в план правильного питания каждого человека</h3>
+        </div>
+        <div class="recepts-cards">
+            <div class="recepts-card">
+                <img src="assets/image/recipes/omelet.webp" alt="омлет">
+                <div class="recepts-text">
+                    <p>Завтрак</p>
+                    <h2>Зелёный омлет со шпинатом и травами</h2>
+                    <div class="recepts-info">
+                        <span>20 мин</span>
+                        <span>405 Ккал</span>
+                    </div>
+                </div>
+            </div>
+            <div class="recepts-card">
+                <img src="assets/image/recipes/soup.webp" alt="супчик">
+                <div class="recepts-text">
+                    <p>Обед</p>
+                    <h2>Кукурузный суп</h2>
+                    <div class="recepts-info">
+                        <span>35 мин</span>
+                        <span>346 Ккал</span>
+                    </div>
+                </div>
+            </div>
+            <div class="recepts-card">
+                <img src="assets/image/recipes/salmon.webp" alt="лосось">
+                <div class="recepts-text">
+                    <p>Ужин</p>
+                    <h2>Лосось в сливочном песто</h2>
+                    <div class="recepts-info">
+                        <span>60 мин</span>
+                        <span>585 Ккал</span>
+                    </div>
+                </div>
+            </div>
+            <div class="recepts-card">
+                <img src="assets/image/recipes/salad.webp" alt="салат">
+                <div class="recepts-text">
+                    <p>Перекус</p>
+                    <h2>Салат с грейпфрутом</h2>
+                    <div class="recepts-info">
+                        <span>10 мин</span>
+                        <span>189 Ккал</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- рецепты конец-->
+
+    <!-- СМИ -->
+    <div class="smi">
+        <div class="smi-block container">
+            <div class="title3">
+                <h2>О нас пишут лучшие российские и зарубежные СМИ:</h2>
+            </div>
+            <div class="smi-cards">
+                <a href="https://www.forbes.ru"><img src="assets/image/smi/media-1.svg" alt="форбс"></a>
+                <a href="https://www.vogue.com"><img src="assets/image/smi/media-2.svg" alt="вог"></a>
+                <a href="https://www.kommersant.ru"><img src="assets/image/smi/media-3.svg" alt="коммерсант"></a>
+                <a href="https://www.esquire.com"><img src="assets/image/smi/media-4.svg" alt="есквайр"></a>
+                <a href="https://www.tatler.com"><img src="assets/image/smi/media-5.svg" alt="татлер"></a>
+                <a href="https://www.go.com"><img src="assets/image/smi/media-6.svg" alt="го"></a>
+            </div>
+        </div>
+    </div>
+    <!-- СМИ конец-->
+
+    <!-- футер -->
+    <footer>
+        <div class="footer container">
+            <div class="f1">
+                <img src="assets/image/logo/logo.svg" alt="лого">
+                <div class="f1t">
+                    <h2>Навигация</h2>
+                    <a href="#">Главная</a>
+                    <a href="#service">Услуги</a>
+                    <a href="#trainings">Тренировки</a>
+                    <a href="#aboutus">О нас</a>
+                    <a href="#recepts">Рецепты</a>
+                </div>
+                <div class="f1t">
+                    <h2>Социальные сети</h2>
+                    <a class="sm" href="https://whatsapp.com/profit">Whats App</a>
+                    <a class="sm" href="https://vk.com/profit">VK</a>
+                    <a class="sm" href="https://t.me/profit">Telegram</a>
+                </div>
+                <div class="f1t">
+                    <h2>Контакты</h2>
+                    <a class="sm" id="footertel" href="tel:+79991628850">Позвонить нам</a>
+                </div>
+            </div>
+            <div class="f2">
+                <p>© ПроФит, 2026. Все права защищены.</p>
+                <p>Разработчица: Карпушина Алиса</p>
+            </div>
+        </div>
+    </footer>
+    <!-- футер конец-->
+</body>
+
+</html>
