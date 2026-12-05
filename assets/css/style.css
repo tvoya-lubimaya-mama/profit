@@ -1055,3 +1055,808 @@ footer {
 
 
 /* футер конец*/
+
+
+/* АДАПТИВ */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+
+    /* Хедер */
+    nav {
+        gap: 14px;
+    }
+    nav a,
+    #tel {
+        font-size: 17px;
+    }
+    .head-btn {
+        font-size: 16px;
+        padding: 9px 24px;
+    }
+
+    /* Баннер */
+    .banner-bgc {
+        height: auto;
+        min-height: 700px;
+    }
+    .banner {
+        padding-top: 40px;
+    }
+    .banner-text h1 {
+        font-size: 34px;
+        width: 100%;
+        max-width: 620px;
+    }
+    .banner-text span {
+        font-size: 76px;
+        margin-top: 30px;
+    }
+    .banner img {
+        height: 640px;
+        width: 500px;
+    }
+
+    /* Услуги */
+    .service {
+        margin-top: 120px;
+    }
+    .service-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+    .service-card {
+        width: calc(33.333% - 16px);
+        max-width: 340px;
+    }
+    .service-card:nth-child(2n+1) {
+        transform: none;
+    }
+    .service-card:nth-child(2n+1):hover {
+        transform: translateY(-5px);
+    }
+
+    /* Тренировки */
+    .trainings,
+    .expert,
+    .recepts,
+    .smi {
+        margin-top: 120px;
+    }
+    .trainings-cards {
+        justify-content: center;
+    }
+
+    /* Эксперты */
+    .expert-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .expert-card {
+        width: calc(50% - 10px);
+        max-width: 340px;
+    }
+
+    /* Подписка */
+    .subscription-block {
+        padding: 40px;
+        height: auto;
+        gap: 30px;
+    }
+    .line,
+    .line2 {
+        display: none;
+    }
+    .tch1, .tch2, .tch3 {
+        display: none;
+    }
+    .tch4 {
+        width: 300px;
+        height: 300px;
+        right: -80px;
+        opacity: 0.5;
+    }
+
+    /* Рецепты */
+    .recepts-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .recepts-card {
+        width: calc(50% - 10px);
+        max-width: 340px;
+    }
+
+    /* СМИ */
+    .smi {
+        padding: 70px 0;
+    }
+    .smi-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px 40px;
+    }
+    .smi-cards img {
+        height: 40px;
+    }
+
+    /* Футер */
+    .f1 {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    .f1 img {
+        width: 100%;
+        height: auto;
+        max-width: 200px;
+    }
+    .f1t {
+        min-width: 160px;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .title h2 {
+        font-size: 40px;
+    }
+    .title p {
+        font-size: 17px;
+    }
+    .title h3 {
+        font-size: 17px;
+    }
+
+    /* Хедер */
+    .header {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 14px 0;
+    }
+    .header img {
+        height: 40px;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ffffff22;
+    }
+    nav a,
+    #tel {
+        font-size: 15px;
+    }
+    .head-btn {
+        font-size: 15px;
+        padding: 8px 20px;
+    }
+
+    /* Баннер */
+    .banner-bgc {
+        min-height: 620px;
+    }
+    .banner {
+        flex-direction: column;
+        padding-top: 160px;
+        gap: 20px;
+        text-align: left;
+    }
+    .banner-text h1 {
+        font-size: 30px;
+    }
+    .banner-text span {
+        font-size: 56px;
+        margin-top: 20px;
+    }
+    .banner img {
+        height: auto;
+        width: 100%;
+        max-width: 460px;
+        object-fit: contain;
+    }
+    .bannerhr {
+        height: 30px;
+    }
+
+    /* Услуги */
+    .service {
+        margin-top: 100px;
+        gap: 60px;
+    }
+    .service-card {
+        width: calc(50% - 12px);
+    }
+
+    /* Тренировки */
+    .trainings {
+        margin-top: 100px;
+        padding-bottom: 70px;
+    }
+    .trainings-block {
+        gap: 30px;
+    }
+    .trainings-card {
+        width: calc(50% - 10px);
+    }
+    .trainings-card img {
+        width: 100%;
+    }
+
+    /* Эксперты */
+    .expert {
+        margin-top: 100px;
+        padding-top: 50px;
+    }
+    .expert-card {
+        width: calc(50% - 10px);
+    }
+
+    /* Подписка */
+    .subscription {
+        padding-top: 100px;
+    }
+    .subscription-block {
+        flex-direction: column;
+        padding: 40px;
+        border-radius: 20px;
+    }
+    .subscription-text {
+        width: 100%;
+    }
+    #subscrtitle h2 {
+        font-size: 38px;
+    }
+    #subscrtitle h3 {
+        font-size: 18px;
+    }
+    .phone {
+        transform: rotate(0);
+        width: 260px;
+        height: 520px;
+    }
+
+    /* Рецепты */
+    .recepts {
+        margin-top: 100px;
+    }
+
+    /* СМИ */
+    .smi {
+        margin-top: 100px;
+    }
+    .title3 h2 {
+        font-size: 26px;
+    }
+
+    /* Футер */
+    .footer {
+        padding: 50px 0;
+        gap: 40px;
+    }
+    .f1 {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .title h2 {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+    .title p {
+        font-size: 15px;
+        letter-spacing: 2px;
+        margin-left: 32px;
+    }
+    .title p::before {
+        width: 22px;
+        left: -32px;
+    }
+    .title h3 {
+        font-size: 15px;
+    }
+
+    /* Хедер */
+    .header img {
+        height: 36px;
+    }
+    nav a,
+    #tel {
+        font-size: 14px;
+    }
+    .head-btn {
+        font-size: 14px;
+        padding: 7px 16px;
+    }
+
+    /* Баннер */
+    .banner-bgc {
+        min-height: 560px;
+    }
+    .banner {
+        padding-top: 170px;
+    }
+    .banner-text h1 {
+        font-size: 24px;
+        line-height: 140%;
+    }
+    .banner-text span {
+        font-size: 42px;
+        line-height: 140%;
+    }
+    .banner-btn {
+        font-size: 15px;
+        padding: 13px 24px;
+    }
+    .bannerhr {
+        height: 22px;
+        margin-top: -10px;
+    }
+
+    /* Услуги */
+    .service {
+        margin-top: 80px;
+        gap: 40px;
+    }
+    .service-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .service-text h2 {
+        font-size: 20px;
+    }
+    .service-text span {
+        font-size: 44px;
+        top: -28px;
+    }
+
+    /* Тренировки */
+    .trainings {
+        margin-top: 80px;
+        padding-bottom: 60px;
+    }
+    .filter {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .filter label {
+        font-size: 14px;
+        padding: 8px 20px;
+    }
+    .trainings-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .trainings-text {
+        height: auto;
+        min-height: 170px;
+    }
+    .trainings-text a {
+        opacity: 1;
+        padding-top: 5px;
+    }
+
+    /* Эксперты */
+    .expert {
+        margin-top: 80px;
+        padding-top: 40px;
+    }
+    .expert-card {
+        width: 100%;
+        max-width: 340px;
+        padding: 24px;
+    }
+    .expert-card img {
+        width: 120px;
+        height: 120px;
+    }
+    .expert-card h2 {
+        font-size: 22px;
+    }
+
+    /* Подписка */
+    .subscription {
+        padding-top: 80px;
+    }
+    .subscription-block {
+        padding: 30px 24px;
+        gap: 24px;
+    }
+    #subscrtitle h2 {
+        font-size: 28px;
+    }
+    #subscrtitle h3 {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+    #subscrtitle span {
+        font-size: 16px;
+    }
+    #subscrtitle a {
+        font-size: 16px;
+        padding: 13px 24px;
+    }
+    .phone {
+        width: 240px;
+        height: 480px;
+        padding: 16px 20px;
+        border-width: 10px;
+    }
+    .train {
+        width: 190px;
+    }
+    .phone_btn {
+        width: 190px;
+        padding: 12px;
+        font-size: 14px;
+    }
+    .inside h3 {
+        font-size: 20px;
+    }
+    .tch4 {
+        width: 220px;
+        height: 220px;
+        right: -90px;
+    }
+
+    /* Рецепты */
+    .recepts {
+        margin-top: 80px;
+        gap: 30px;
+    }
+    .recepts-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .recepts-text h2 {
+        font-size: 22px;
+    }
+
+    /* СМИ */
+    .smi {
+        margin-top: 80px;
+        padding: 60px 0;
+    }
+    .smi-block {
+        gap: 30px;
+    }
+    .title3 h2 {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+    .smi-cards {
+        gap: 24px 30px;
+    }
+    .smi-cards img {
+        height: 32px;
+    }
+
+    /* Футер */
+    .footer {
+        padding: 40px 0;
+        gap: 30px;
+    }
+    .f1 {
+        flex-direction: column;
+        gap: 26px;
+    }
+    .f1 img {
+        max-width: 160px;
+    }
+    .f1t h2 {
+        font-size: 18px;
+    }
+    .f1t a,
+    .sm {
+        font-size: 16px;
+    }
+    .f2 {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .f2 p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 14px;
+    }
+
+    .title h2 {
+        font-size: 26px;
+    }
+    .title p {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+        margin-left: 26px;
+    }
+    .title p::before {
+        width: 18px;
+        left: -26px;
+    }
+    .title h3 {
+        font-size: 14px;
+        line-height: 150%;
+    }
+
+    /* Хедер */
+    .header {
+        gap: 10px;
+        padding: 12px 0;
+    }
+    .header img {
+        height: 32px;
+    }
+    nav {
+        gap: 6px;
+    }
+    nav a,
+    #tel {
+        font-size: 13px;
+    }
+    .head-btn {
+        font-size: 13px;
+        padding: 6px 14px;
+    }
+
+    /* Баннер */
+    .banner-bgc {
+        min-height: 520px;
+    }
+    .banner {
+        padding-top: 165px;
+        gap: 16px;
+    }
+    .banner-text {
+        gap: 18px;
+    }
+    .banner-text h1 {
+        font-size: 19px;
+        line-height: 145%;
+    }
+    .banner-text span {
+        font-size: 30px;
+        margin-top: 12px;
+    }
+    .banner-btn {
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+    .bannerhr {
+        height: 16px;
+    }
+
+    /* Услуги */
+    .service {
+        margin-top: 60px;
+        gap: 30px;
+    }
+    .service-cards {
+        gap: 16px;
+    }
+    .service-text {
+        padding: 16px;
+        gap: 12px;
+    }
+    .service-text h2 {
+        font-size: 18px;
+    }
+    .service-text a {
+        font-size: 13px;
+    }
+    .service-text span {
+        font-size: 36px;
+        top: -24px;
+    }
+
+    /* Тренировки */
+    .trainings {
+        margin-top: 60px;
+        padding-bottom: 50px;
+    }
+    .trainings-block {
+        gap: 24px;
+    }
+    .filter {
+        gap: 8px;
+    }
+    .filter label {
+        font-size: 13px;
+        padding: 7px 14px;
+    }
+    .trainings-text {
+        padding: 16px;
+        min-height: 160px;
+    }
+    .trainings-text h2 {
+        font-size: 20px;
+    }
+    .trainings-text h3 {
+        font-size: 15px;
+    }
+    .trainings-text p {
+        font-size: 14px;
+    }
+    .type {
+        font-size: 12px;
+        padding: 2px 8px;
+    }
+
+    /* Эксперты */
+    .expert {
+        margin-top: 60px;
+        padding-top: 30px;
+    }
+    .expert-block {
+        gap: 30px;
+    }
+    .expert-card {
+        padding: 20px;
+    }
+    .expert-card img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 12px;
+    }
+    .expert-card h2 {
+        font-size: 18px;
+    }
+    .expert-card p {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    /* Подписка */
+    .subscription {
+        padding-top: 60px;
+    }
+    .subscription-block {
+        padding: 24px 18px;
+        gap: 20px;
+    }
+    #subscrtitle {
+        gap: 16px;
+    }
+    #subscrtitle h2 {
+        font-size: 22px;
+    }
+    #subscrtitle h3 {
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+    #subscrtitle span {
+        font-size: 14px;
+    }
+    #subscrtitle a {
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+    .phone {
+        width: 220px;
+        height: 440px;
+        padding: 14px 16px;
+        border-width: 9px;
+        border-radius: 40px;
+    }
+    .camera {
+        width: 60px;
+        height: 16px;
+    }
+    .logo_phone {
+        height: 24px;
+    }
+    .inside h3 {
+        font-size: 18px;
+    }
+    .inside {
+        gap: 14px;
+    }
+    .train {
+        width: 168px;
+        padding: 8px;
+        gap: 8px;
+    }
+    .train img {
+        width: 40px;
+        height: 40px;
+    }
+    .train h4 {
+        font-size: 12px;
+    }
+    .train h4 span {
+        font-size: 11px;
+    }
+    .train p {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+    .phone_btn {
+        width: 168px;
+        padding: 10px;
+        font-size: 13px;
+    }
+    .tch4 {
+        width: 160px;
+        height: 160px;
+        right: -60px;
+    }
+
+    /* Рецепты */
+    .recepts {
+        margin-top: 60px;
+    }
+    .recepts-text {
+        padding: 16px 18px;
+        gap: 10px;
+    }
+    .recepts-text h2 {
+        font-size: 19px;
+    }
+    .recepts-text p {
+        font-size: 11px;
+        padding: 3px 12px;
+    }
+    .recepts-info span {
+        font-size: 14px;
+    }
+
+    /* СМИ */
+    .smi {
+        margin-top: 60px;
+        padding: 50px 0;
+    }
+    .smi-cards {
+        gap: 20px 24px;
+    }
+    .smi-cards img {
+        height: 26px;
+    }
+    .title3 h2 {
+        font-size: 18px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Футер */
+    .footer {
+        padding: 36px 0;
+        gap: 26px;
+    }
+    .f1 {
+        gap: 22px;
+    }
+    .f1 img {
+        max-width: 140px;
+    }
+    .f1t h2 {
+        font-size: 16px;
+    }
+    .f1t a,
+    .sm {
+        font-size: 14px;
+    }
+    .sm {
+        padding-left: 26px;
+    }
+    .sm::before {
+        width: 18px;
+        height: 18px;
+    }
+    .f2 p {
+        font-size: 13px;
+    }
+}
